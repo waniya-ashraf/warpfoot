@@ -2,72 +2,87 @@
 
 ### Enter the Adventure. Test Your Skills.
 
-An interactive 3D adventure game built with HTML, CSS, JavaScript, and Streamlit. WarpFoot offers an engaging gaming experience where players explore immersive environments, overcome challenges, and progress through an adventurous gameplay experience.
+WarpFoot is an interactive 3D endless runner game featuring six playable characters, five unique worlds, dynamic animations, obstacles, coins, and exciting challenges.
 
-✨ **[Play the Live Game](https://warpfoot-game.streamlit.app/)** ✨
+✨ **[Play WarpFoot Live](https://warpfoot-game.streamlit.app/)** ✨
 
-## 🎯 Purpose
+## 🎯 About the Project
 
-WarpFoot is designed to bring an exciting and interactive gaming experience to the browser. It combines engaging gameplay, visual effects, and immersive environments to make the player's journey more enjoyable.
+WarpFoot is a hands-on practice project created while learning Generative AI. I built this project to explore practical development, experiment with AI-assisted coding, and turn ideas into an interactive gaming experience.
 
-## ✨ What It Offers
+The goal was to apply my learning through a creative project while exploring game logic, animations, user interactions, and web application development.
 
-Players can experience:
+## ✨ Game Features
 
-- Interactive gameplay with engaging challenges
-- 3D-inspired environments and visual effects
-- Smooth animations and interactive elements
-- An immersive adventure experience
-- Browser-based gameplay without requiring a separate game installation
+- **6 Playable Characters:** Choose from six different runners, each with unique abilities.
+- **5 Unique Worlds:** Explore different environments during your adventure.
+- **Endless Runner Gameplay:** Run, dodge obstacles, and challenge yourself.
+- **Collectibles:** Collect coins and gems during your runs.
+- **Character Abilities:** Use special abilities to improve your gameplay.
+- **Interactive Shop:** Purchase upgrades and additional hearts.
+- **Missions & Rewards:** Complete challenges and collect rewards.
+- **Sound Effects:** Enjoy interactive audio elements.
+- **Responsive Controls:** Play using keyboard controls or mobile swipe gestures.
 
-## 🛠️ What It's Made Of
+## 🛠️ Technologies Used
 
-| **Technology** | **Role** |
+| Technology | Purpose |
 |---|---|
-| Python | Application backend |
+| Python | Application integration |
 | Streamlit | Web interface and deployment |
-| HTML5 | Game structure |
-| CSS3 | Styling, animations, and visual effects |
-| JavaScript | Game interactions and functionality |
+| HTML5 Canvas | Game rendering |
+| CSS3 | Styling and visual presentation |
+| JavaScript | Game logic, animations, and interactions |
 
 ## 📁 Project Structure
 
-| **File** | **Contents** |
+| File | Description |
 |---|---|
-| `app.py` | Streamlit application and game integration |
-| `game.html` | Main game, gameplay logic, animations, and interface |
-| `requirements.txt` | Python dependencies required to run the application |
+| `app.py` | Main Streamlit application |
+| `game.html` | Game interface, graphics, animations, and gameplay logic |
+| `requirements.txt` | Required Python dependencies |
 
-## 🚀 How to Run Locally
+## 🎮 Controls
 
-1. Install Python (3.10 or newer).
-2. Download this repository using the green **Code** button and select **Download ZIP**.
+| Action | Control |
+|---|---|
+| Move Left | ← / A |
+| Move Right | → / D |
+| Jump | ↑ / W / Space |
+| Slide | ↓ / S |
+| Special Ability | E / Shift |
+| Pause | P / Esc |
+| Start Game | Enter |
+| Sound On/Off | M |
+
+Mobile players can use swipe gestures to control the character.
+
+## 🚀 Run Locally
+
+1. Install Python 3.10 or newer.
+2. Download the repository using the green **Code** button and select **Download ZIP**.
 3. Extract the downloaded folder.
 4. Open a terminal inside the project folder.
-5. Install the required dependencies:
+5. Install dependencies:
 
    ```bash
    python -m pip install -r requirements.txt
    ```
 
-6. Run the application:
+6. Start the application:
 
    ```bash
    streamlit run app.py
    ```
 
-7. Open the local URL displayed in your terminal to play the game.
+7. Open the local URL displayed in your terminal.
 
 ## 🌐 Live Demo
 
-Experience WarpFoot online:
-
-**[https://warpfoot-game.streamlit.app/](https://warpfoot-game.streamlit.app/)**
+**[Play WarpFoot](https://warpfoot-game.streamlit.app/)**
 
 ## 👩‍💻 Developer
 
-[Waniya Ashraf](https://github.com/waniya-ashraf)
+[**Waniya Ashraf**](https://github.com/waniya-ashraf)
 
----
-
-⭐ If you enjoy WarpFoot, consider starring this repository!
+Created as a practical learning project during my Generative AI journey.
