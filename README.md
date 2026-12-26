@@ -66,9 +66,7 @@ Experience WarpFoot online:
 
 ## 👩‍💻 Developer
 
-**[Waniya Ashraf](https://github.com/waniya-ashraf)**
-
-Software Engineering Student | Game Development Enthusiast
+[Waniya Ashraf](https://github.com/waniya-ashraf)
 
 ---
 
