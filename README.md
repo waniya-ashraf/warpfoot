@@ -1,28 +1,43 @@
-# 🎮 WarpFoot
+# 🎮 WarpFoot: Five Worlds
 
-### Enter the Adventure. Test Your Skills.
+**Enter the Adventure. Test Your Skills.**
 
-WarpFoot is an interactive 3D endless runner game featuring six playable characters, five unique worlds, dynamic animations, obstacles, coins, and exciting challenges.
+WarpFoot is an interactive 3D-style endless runner with six playable characters, five unique worlds, dynamic animations, obstacles, coins, and exciting challenges.
 
-✨ **[Play WarpFoot Live](https://warpfoot-game.streamlit.app/)** ✨
+✨ **[Play WarpFoot Live](YOUR_LIVE_LINK)** ✨
 
 ## 🎯 About the Project
 
-WarpFoot is a hands-on practice project created while learning Generative AI. I built this project to explore practical development, experiment with AI-assisted coding, and turn ideas into an interactive gaming experience.
+WarpFoot is a hands-on practice project created while learning Generative AI. I built it to explore practical development, experiment with AI-assisted coding, and turn ideas into an interactive gaming experience.
 
 The goal was to apply my learning through a creative project while exploring game logic, animations, user interactions, and web application development.
 
 ## ✨ Game Features
 
-- **6 Playable Characters:** Choose from six different runners, each with unique abilities.
-- **5 Unique Worlds:** Explore different environments during your adventure.
-- **Endless Runner Gameplay:** Run, dodge obstacles, and challenge yourself.
+- **6 Playable Characters:** Choose from six runners, each with a unique ability.
+- **5 Unique Worlds:** Jungle Temple, Frozen Peaks, Lava Desert, Ocean Bridge, and Neon City.
+- **Endless Runner Gameplay:** Run, jump, slide, and dodge obstacles.
+- **Running Animations:** Each character has its own rear-view running animation.
+- **Interactive Home Screen:** Animated buttons with hover and tap effects, falling snow, and floating embers.
 - **Collectibles:** Collect coins and gems during your runs.
-- **Character Abilities:** Use special abilities to improve your gameplay.
-- **Interactive Shop:** Purchase upgrades and additional hearts.
-- **Missions & Rewards:** Complete challenges and collect rewards.
-- **Sound Effects:** Enjoy interactive audio elements.
-- **Responsive Controls:** Play using keyboard controls or mobile swipe gestures.
+- **Character Abilities:** Use and upgrade special abilities.
+- **Shop:** Buy an extra heart for your next run.
+- **Missions, Season Pass & Daily Reward:** Complete challenges and claim coins.
+- **Lava Escape Event:** Run 300 m for a daily coin bonus.
+- **2 Player Challenge:** Take turns on one device and compare scores.
+- **Sound & Music:** Turn audio on or off at any time.
+- **Responsive Design:** Portrait and landscape layouts for mobile and desktop.
+
+## 🏃 Characters
+
+| Character | Ability |
+|---|---|
+| Leo | Magnet Boost |
+| Kira | Double Jump |
+| Kai | Shield Charge |
+| Maya | Coin Multiplier |
+| Ren | Jetpack Dash |
+| Tara | Water Boost |
 
 ## 🛠️ Technologies Used
 
@@ -33,6 +48,7 @@ The goal was to apply my learning through a creative project while exploring gam
 | HTML5 Canvas | Game rendering |
 | CSS3 | Styling and visual presentation |
 | JavaScript | Game logic, animations, and interactions |
+| Google Gemini | Character and menu artwork |
 
 ## 📁 Project Structure
 
@@ -59,7 +75,7 @@ Mobile players can use swipe gestures to control the character.
 
 ## 🚀 Run Locally
 
-1. Install Python 3.10 or newer.
+1. Install **Python 3.10** or newer.
 2. Download the repository using the green **Code** button and select **Download ZIP**.
 3. Extract the downloaded folder.
 4. Open a terminal inside the project folder.
@@ -79,10 +95,10 @@ Mobile players can use swipe gestures to control the character.
 
 ## 🌐 Live Demo
 
-**[Play WarpFoot](https://warpfoot-game.streamlit.app/)**
+[Play WarpFoot](YOUR_LIVE_LINK)
 
 ## 👩‍💻 Developer
 
-[**Waniya Ashraf**](https://github.com/waniya-ashraf)
+**Waniya Ashraf**
 
 Created as a practical learning project during my Generative AI journey.
