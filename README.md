@@ -4,7 +4,7 @@
 
 WarpFoot is an interactive 3D-style endless runner with six playable characters, five unique worlds, dynamic animations, obstacles, coins, and exciting challenges.
 
-✨ **[Play WarpFoot Live](YOUR_LIVE_LINK)** ✨
+✨ **[Play WarpFoot Live](https://warpfoot-game.streamlit.app/)** ✨
 
 ## 🎯 About the Project
 
@@ -95,7 +95,7 @@ Mobile players can use swipe gestures to control the character.
 
 ## 🌐 Live Demo
 
-[Play WarpFoot](YOUR_LIVE_LINK)
+[Play WarpFoot](https://warpfoot-game.streamlit.app/)
 
 ## 👩‍💻 Developer
 
